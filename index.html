@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaithoju Eshwar, Robotics Application Engineer</title>
+<meta name="claude:search" content="Portfolio website of Kaithoju Eshwar, a robotics application engineer. Visitors read about experience, skills and projects on a fleet dashboard layout with a 3D warehouse of moving robots.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{--bg:#0e1a2b;--card:#16263d;--ink:#eaf1fb;--mute:#9db0c9;--acc:#ffb020;--line:#2b4263;background:var(--bg);color:var(--ink);font:16px/1.6 'Space Grotesk',system-ui,sans-serif;color-scheme:dark}
+body[data-look=blue]{--bg:#12479b;--card:transparent;--ink:#fff;--mute:#cfe0fb;--acc:#8ff0ff;--line:#ffffff66;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:28px 28px}
+body[data-look=clean]{--bg:#fff;--card:#f2f6f7;--ink:#14232b;--mute:#52666f;--acc:#00707a;--line:#d5e1e4;color-scheme:light}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;z-index:2}
+button{font:inherit;font-size:14px;background:none;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:5px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+main{max-width:960px;margin:auto;padding:0 20px}
+header{padding:56px 0 24px}
+h1{font-size:clamp(2.2rem,8vw,4.2rem);line-height:1.05}
+header p{color:var(--mute);max-width:62ch;margin-top:14px}
+header .role{color:var(--acc);font-size:1.3rem}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.cta{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}
+.path{height:34px;border-bottom:2px dashed var(--line);position:relative;margin-bottom:8px}
+.bot{position:absolute;bottom:-9px;left:0;width:34px;height:18px;border-radius:5px;background:var(--acc);animation:drive 9s ease-in-out infinite alternate}
+@keyframes drive{to{left:calc(100% - 34px)}}
+@media(prefers-reduced-motion:reduce){.bot{animation:none}html{scroll-behavior:auto}}
+h2{font-size:1.5rem;margin:44px 0 16px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.box h3{font-size:1.1rem}
+.box small{color:var(--mute);display:block;margin-bottom:8px}
+ul{padding-left:18px}li{margin:5px 0}
+.job{margin-bottom:14px}
+[data-look=blue] .box{border-radius:0;border-style:dashed}
+[data-look=blue] h2{border-bottom:2px solid var(--line)}
+[data-look=clean] header{text-align:center}
+[data-look=clean] header p{margin-inline:auto}
+[data-look=clean] .cta{justify-content:center}
+[data-look=clean] .path{display:none}
+[data-look=clean] .box{border:0}
+[data-look=clean] .job{background:none;border-left:3px solid var(--acc);border-radius:0}
+footer{padding:44px 0;color:var(--mute)}
+#fleet{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.6}
+[data-look=clean] #fleet{opacity:.18}
+body[data-look] .box{background:color-mix(in srgb,var(--bg) 86%,var(--ink) 4%);background:color-mix(in srgb,var(--bg) 88%,transparent)}
+.tabs{display:none;gap:8px;flex-wrap:wrap;margin-top:24px;align-content:start}
+[data-look=panel] .tabs{display:flex}
+[data-look=panel] section:not(.on){display:none}
+[data-look=panel] .path,[data-look=clean] .path{display:none}
+[data-look=blue] section{position:relative;border-left:3px dashed var(--acc);padding:1px 0 16px 26px}
+[data-look=blue] section::before{content:'';position:absolute;left:-11px;top:50px;width:19px;height:19px;border-radius:50%;background:var(--acc)}
+[data-look=blue] h2{border:0}
+@media(min-width:800px){
+body[data-look=blue] section{width:66%}
+body[data-look=blue] section:nth-of-type(even){margin-left:34%}
+body[data-look=panel] main,body[data-look=clean] main{max-width:1120px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:36px;align-items:start}
+body[data-look=panel] header{grid-column:1;grid-row:1/span 3;position:sticky;top:20px;padding-top:28px}
+body[data-look=panel] :is(.tabs,section,footer){grid-column:2}
+body[data-look=panel] h1{font-size:2.6rem}
+body[data-look=clean] header{grid-column:1;grid-row:1/span 3;text-align:left;padding-top:44px}
+body[data-look=clean] header .cta{justify-content:flex-start}
+body[data-look=clean] h1{font-size:2.5rem}
+body[data-look=clean] section{grid-column:2}
+body[data-look=clean] footer{grid-column:1;grid-row:4/span 2;overflow-wrap:anywhere}
+}
+@media(max-width:799px){
+header{text-align:center;padding-top:28px}
+header img{display:block;margin-inline:auto;width:160px!important;height:160px!important}
+header .cta{justify-content:center;gap:10px}
+.cta a{border:1px solid var(--line);border-radius:22px;padding:10px 16px;background:var(--card)}
+.tabs button{flex:1 1 40%;min-height:44px}
+#fleet{opacity:.35}
+footer{overflow-wrap:anywhere}
+}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+#cf label{display:block;margin-bottom:12px}
+#cf input,#cf textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:4px}
+#cf button{min-height:44px;background:var(--acc);color:var(--bg)}
+</style>
+</head>
+<body data-look="panel">
+<main>
+<header>
+<img src="photo.jpg" alt="Kaithoju Eshwar" width="200" height="200" style="width:200px;height:200px;object-fit:cover;border-radius:16px;border:2px solid var(--acc);margin-bottom:16px">
+<h1>Kaithoju Eshwar</h1>
+<p class="role">Robotics Application Engineer</p>
+<p>I deploy, integrate and support Autonomous Mobile Robots (AMRs) in industrial facilities, from site survey to commissioning and troubleshooting.</p>
+<div class="cta">
+<a href="mailto:eshwarkaithoju4352@gmail.com">Email me</a>
+<a href="https://www.linkedin.com/in/kaithoju-eshwar-8ab893291/" target="_blank" rel="noopener">View LinkedIn</a>
+<a href="https://github.com/kaithoju4352" target="_blank" rel="noopener">View GitHub</a>
+<a href="resume.pdf" download="Kaithoju_Eshwar_Resume.pdf">Download resume</a>
+<a href="#work">See experience</a>
+</div>
+</header>
+<div class="path" aria-hidden="true"><span class="bot"></span></div>
+
+<h2>Highlights</h2>
+<div class="grid">
+<div class="box"><h3>5+ AMRs</h3>Deployed and supported as a fleet</div>
+<div class="box"><h3>99%+ uptime</h3>Across deployed robotic systems</div>
+<div class="box"><h3>Customer facing</h3>AMR-10 demos, including the CII Innovation Summit</div>
+</div>
+
+<h2 id="work">Experience</h2>
+<div class="box job"><h3>Field Application Engineer</h3><small>Virya Autonomous Technologies, Bengaluru. June 2026 to present</small>
+<ul>
+<li>Give live AMR-10 demonstrations and technical presentations at customer events.</li>
+<li>Survey customer sites for navigation routes, charging stations, Wi-Fi coverage and system integration.</li>
+<li>Support commissioning, FAT, SAT, deployment, operator training and post-installation support.</li>
+</ul></div>
+<div class="box job"><h3>Deployment &amp; Technical Support Engineer</h3><small>Anscer Robotics, Bengaluru. July 2025 to May 2026</small>
+<ul>
+<li>Supported 5+ AMRs: AMR250 (pallet lifter, shelf lifter, tugger), TR1000 (tugger) and LBR500 (trolley lifter).</li>
+<li>Resolved hardware, ROS, localization, MQTT, LiDAR, IMU and networking issues through root cause analysis.</li>
+<li>Performed maintenance, calibration, upgrades, docking checks and diagnostics, with over 99% uptime.</li>
+</ul></div>
+
+<h2>Skills</h2>
+<div class="grid">
+<div class="box"><h3>Robotics</h3>ROS, ROS2, AMR, Fleet Management System, MQTT</div>
+<div class="box"><h3>Networking</h3>TCP/IP, SSH, static IP, DHCP, Ethernet</div>
+<div class="box"><h3>Software</h3>Python, Ubuntu Linux, Windows, Docker, Git, VS Code, MySQL</div>
+<div class="box"><h3>Simulation</h3>Gazebo, RViz</div>
+<div class="box"><h3>AI tools</h3>ChatGPT, GitHub Copilot, Gemini, Claude</div>
+</div>
+
+<h2>Projects</h2>
+<div class="grid">
+<div class="box"><h3>Embedded Spider Robot</h3><small>Arduino, Embedded C, ultrasonic sensor</small>A multi-legged robot with servo motors, PWM control and real-time obstacle detection. Path deviation under 5%.</div>
+<div class="box"><h3>Rice Quality Analysis</h3><small>Python, OpenCV, machine learning</small>A model that classifies 1000+ rice grains with 92% accuracy using preprocessing and feature extraction.</div>
+</div>
+
+<h2>Education and certifications</h2>
+<div class="grid">
+<div class="box"><h3>B.Tech, Electronics &amp; Communication</h3>Malla Reddy Institute of Technology and Science, Hyderabad, 2020 to 2024</div>
+<div class="box"><h3>Certifications</h3>ROS Essentials (Udemy), Linux for Robotics (Udemy), Python for Data Analysis &amp; Machine Learning (Quality Thought)</div>
+</div>
+
+<footer>
+<h2>Send me a message</h2>
+<form method="POST" action="https://formsubmit.co/eshwarkaithoju4352@gmail.com" class="box" id="cf">
+<p hidden><label>Leave empty <input name="_honey"></label></p>
+<input type="hidden" name="_subject" value="New message from your portfolio">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+<label>Address (optional)<input name="address" autocomplete="street-address"></label>
+<label>Message<textarea name="message" rows="4"></textarea></label>
+<button type="submit">Send message</button>
+<p id="cs" role="status"></p>
+</form>
+<h2>Contact</h2>
+<p><a href="mailto:eshwarkaithoju4352@gmail.com">eshwarkaithoju4352@gmail.com</a><br><a href="tel:+919701544136">+91 97015 44136</a><br>Hyderabad, India. I speak English, Telugu and Hindi.</p>
+</footer>
+</main>
+<script>
+const btns=document.querySelectorAll('[data-l]');
+btns.forEach(b=>b.onclick=()=>{
+document.body.dataset.look=b.dataset.l;
+btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+});
+</script>
+<canvas id="fleet" aria-hidden="true"></canvas>
+<script>
+(()=>{
+const main=document.querySelector('main'),tabs=document.createElement('div');tabs.className='tabs';
+let sec;const secs=[];
+[...main.children].forEach(el=>{
+if(el.tagName==='H2'){sec=document.createElement('section');main.insertBefore(sec,el);secs.push(sec)}
+if(el.tagName==='FOOTER')sec=null;
+if(sec)sec.appendChild(el);
+});
+main.insertBefore(tabs,secs[0]);
+const cf=document.getElementById('cf');secs[4].append(cf.previousElementSibling,cf);
+const show=i=>{secs.forEach((s,j)=>s.classList.toggle('on',i===j));[...tabs.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+secs.forEach((s,i)=>{const b=document.createElement('button');b.textContent=['Highlights','Experience','Skills','Projects','Education'][i];b.onclick=()=>show(i);tabs.appendChild(b)});
+show(0);
+document.querySelector('a[href="#work"]').addEventListener('click',()=>show(1));
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+try{
+const T=THREE,r=new T.WebGLRenderer({canvas:document.getElementById('fleet'),alpha:true,antialias:true});
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(50,1,1,200);
+sc.add(new T.HemisphereLight(0xffffff,0x223355,1.1));
+sc.add(new T.GridHelper(80,40,0x5c86c4,0x3b5a88));
+const mat=c=>new T.MeshStandardMaterial({color:c});
+const add=(p,c,w,h,d,x,y,z)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),mat(c));o.position.set(x,y,z);p.add(o);return o};
+for(let x=-24;x<=24;x+=12)for(let z=-18;z<=12;z+=10){add(sc,0x4a6794,5,.2,2,x,1,z);add(sc,0x4a6794,5,.2,2,x,2.6,z);[-2.4,2.4].forEach(i=>add(sc,0x8ba3c7,.2,3,.2,x+i,1.5,z));add(sc,0xc99a5b,1.6,1.2,1.6,x-1,1.7,z)}
+const fleet=[];
+for(let i=0;i<8;i++){const g=new T.Group();add(g,i%2?0xffb020:0x2fd4c4,2,.7,2.6,0,.6,0);add(g,0x172238,.8,.4,.8,0,1.1,.4);add(g,0xffffff,1.4,.15,.1,0,.6,1.33);sc.add(g);
+fleet.push({g,w:6+(i%4)*6,h:i<4?5:13,cz:i<4?-8:0,t:i*.13})}
+const size=()=>{r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.fov=cam.aspect<1?75:50;cam.updateProjectionMatrix()};
+addEventListener('resize',size);size();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const place=(f,u)=>{const{w,h,cz}=f,L=4*(w+h);let d=(u%1)*L,x,z,a;
+if(d<2*w){x=d-w;z=-h;a=Math.PI/2}else if((d-=2*w)<2*h){x=w;z=d-h;a=0}else if((d-=2*h)<2*w){x=w-d;z=h;a=-Math.PI/2}else{d-=2*w;x=-w;z=h-d;a=Math.PI}
+f.g.position.set(x,0,z+cz);f.g.rotation.y=a};
+const loop=ms=>{const s=still?0:ms/1000;
+fleet.forEach(f=>place(f,f.t+s*2.5/(4*(f.w+f.h))));
+cam.position.set(Math.sin(s*.08)*8,22-Math.min(scrollY/200,8),30);cam.lookAt(0,0,-2);
+r.render(sc,cam);if(!still)requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
+}catch(e){}
+</script>
+<canvas id="bot3d" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+try{
+const T=THREE,cv=document.getElementById('bot3d'),r=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new T.Scene(),cam=new T.OrthographicCamera(0,1,1,0,-1000,1000);
+scene.add(new T.HemisphereLight(0xffffff,0x334466,1));
+const sun=new T.DirectionalLight(0xffffff,.6);sun.position.set(1,1,2);scene.add(sun);
+const body=new T.MeshStandardMaterial({color:0xdfe7f2,metalness:.3,roughness:.4}),acc=new T.MeshStandardMaterial({color:0xffb020}),dark=new T.MeshStandardMaterial({color:0x223048}),bot=new T.Group();
+const box=(p,m,w,h,d,x,y,z)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);p.add(o);return o};
+box(bot,body,50,52,32,0,0,0);box(bot,acc,24,12,4,0,6,18);box(bot,body,42,30,30,0,44,0);box(bot,dark,34,14,4,0,45,16);
+box(bot,acc,7,6,3,-8,45,19);box(bot,acc,7,6,3,8,45,19);box(bot,dark,3,14,3,0,66,0);box(bot,acc,9,9,9,0,76,0);
+const limb=(x,y,len,w)=>{const g=new T.Group();g.position.set(x,y,0);box(g,dark,w,len,w,0,-len/2,0);box(g,acc,w+4,9,w+8,0,-len,2);bot.add(g);return g};
+const aL=limb(-33,20,38,10),aR=limb(33,20,38,10),lL=limb(-14,-26,36,13),lR=limb(14,-26,36,13);
+scene.add(bot);
+let W,H,start,id;
+const size=()=>{W=innerWidth;H=innerHeight;r.setSize(W,H,false);cam.right=W;cam.top=H;cam.updateProjectionMatrix()};
+size();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const frame=now=>{
+if(!start)start=now;
+const t=(now-start)/1000,p=still?1:Math.min(t/4.5,1),s=W<600?.75:1.2,run=p<1;
+bot.scale.setScalar(s*(run?1.2:.75));
+const endX=W-48*s,endY=62*s;
+const x=p<.75?W/2+Math.sin(p*9)*W*.22:(W/2+Math.sin(6.75)*W*.22)+(endX-W/2-Math.sin(6.75)*W*.22)*(p-.75)*4;
+bot.position.set(x,(H+120)+(endY-H-120)*p+(run?Math.abs(Math.sin(t*11))*8:0),0);
+bot.rotation.set(run?.25:0,run?Math.cos(p*9)*.6:-.4,0);
+const a=run?Math.sin(t*11):0;
+lL.rotation.x=a;lR.rotation.x=-a;aL.rotation.x=-a;aR.rotation.x=a;
+aR.rotation.z=!run&&t<8&&!still?2.5+Math.sin(t*9)*.35:0;
+r.render(scene,cam);
+if(!still&&t<8)id=requestAnimationFrame(frame);
+};
+const go=()=>{cancelAnimationFrame(id);start=0;id=requestAnimationFrame(frame)};
+go();
+addEventListener('resize',()=>{size();go()});
+}catch(e){document.getElementById('bot3d').remove()}
+</script>
+<script>
+document.getElementById('cf').addEventListener('submit',async e=>{
+e.preventDefault();
+const f=e.target,s=document.getElementById('cs');
+s.textContent='Sending…';
+try{
+const res=await fetch('https://formsubmit.co/ajax/eshwarkaithoju4352@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+const out=await res.json();
+if(!res.ok||String(out.success)!=='true')throw 0;
+f.reset();s.textContent='Thank you. Your message has been sent.';
+}catch(err){s.textContent='The message was not sent. Please email me at eshwarkaithoju4352@gmail.com.'}
+});
+</script>
+</body>
+</html>
